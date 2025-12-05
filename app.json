@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "RiceSureApp",
+    "slug": "RiceSureApp",
+    "version": "1.0.0",
+
+    "splash": {
+      "image": "./assets/ricesure1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "plugins": [
+      "expo-font",
+      "expo-asset"
+    ],
+
+    "android": {
+      "package": "com.crownjames.ricesureapp",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+
+    "ios": {
+      "bundleIdentifier": "com.crownjames.ricesureapp",
+      "supportsTablet": true,
+      "buildNumber": "1.0.0"
+    }
+  }
+}
